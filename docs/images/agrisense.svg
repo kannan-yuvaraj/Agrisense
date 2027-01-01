@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-labelledby="t" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="t">AgriSense. Should I water today? Look up first. A row of young plants, with sun on one side and a rain cloud on the other.</title>
+  <style>
+    .drop { animation: fall 1.4s linear infinite; }
+    .sway { animation: sway 5s ease-in-out infinite; }
+    .sun { animation: spin 60s linear infinite; transform-origin: 790px 120px; }
+    @keyframes fall { from { transform: translate(0, -12px); opacity: 0 } 30% { opacity: 1 } to { transform: translate(-14px, 62px); opacity: 0 } }
+    @keyframes sway { 0%, 100% { transform: rotate(-2.5deg) } 50% { transform: rotate(2.5deg) } }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    @media (prefers-reduced-motion: reduce) { .drop, .sway, .sun { animation: none } }
+  </style>
+  <clipPath id="c"><rect width="1280" height="420" rx="18"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="1280" height="420" fill="#fdf3dc"/>
+    <circle cx="790" cy="120" r="46" fill="#ffc857"/>
+    <circle class="sun" cx="790" cy="120" r="66" fill="none" stroke="#ffc857" stroke-width="11" stroke-dasharray="9 25.5" stroke-linecap="round"/>
+    <path class="drop" style="animation-delay:0.45s" d="M985 179 l-5 20" stroke="#3b82c4" stroke-width="5" stroke-linecap="round"/><path class="drop" style="animation-delay:0.55s" d="M1009 176 l-5 20" stroke="#3b82c4" stroke-width="5" stroke-linecap="round"/><path class="drop" style="animation-delay:0.10s" d="M1033 192 l-5 20" stroke="#3b82c4" stroke-width="5" stroke-linecap="round"/><path class="drop" style="animation-delay:0.13s" d="M1057 193 l-5 20" stroke="#3b82c4" stroke-width="5" stroke-linecap="round"/><path class="drop" style="animation-delay:0.08s" d="M1081 191 l-5 20" stroke="#3b82c4" stroke-width="5" stroke-linecap="round"/><path class="drop" style="animation-delay:0.30s" d="M1105 177 l-5 20" stroke="#3b82c4" stroke-width="5" stroke-linecap="round"/><path class="drop" style="animation-delay:0.61s" d="M1129 177 l-5 20" stroke="#3b82c4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M985 178 a36 36 0 0 1 4 -72 a52 52 0 0 1 98 -16 a44 44 0 0 1 60 88 z" fill="#9fb4c4"/>
+    <path d="M520 420 V384 Q650 330 760 356 T900 350 T1040 354 T1280 346 V420 z" fill="#8b5e3c"/>
+    <g class="sway" style="animation-delay:0s;transform-origin:730px 350px"><path d="M730 352 V268" stroke="#2e6b3d" stroke-width="7" stroke-linecap="round"/><path d="M730 318 q-34 -4 -40 -36 q36 0 40 36z M730 296 q34 -4 40 -36 q-36 0 -40 36z" fill="#3fa34d"/><path d="M730 272 q-13 -16 0 -34 q13 18 0 34z" fill="#ffc857"/></g><g class="sway" style="animation-delay:0.7s;transform-origin:850px 350px"><path d="M850 352 V268" stroke="#2e6b3d" stroke-width="7" stroke-linecap="round"/><path d="M850 318 q-34 -4 -40 -36 q36 0 40 36z M850 296 q34 -4 40 -36 q-36 0 -40 36z" fill="#3fa34d"/><path d="M850 272 q-13 -16 0 -34 q13 18 0 34z" fill="#ffc857"/></g><g class="sway" style="animation-delay:1.3s;transform-origin:970px 350px"><path d="M970 352 V268" stroke="#2e6b3d" stroke-width="7" stroke-linecap="round"/><path d="M970 318 q-34 -4 -40 -36 q36 0 40 36z M970 296 q34 -4 40 -36 q-36 0 -40 36z" fill="#3fa34d"/><path d="M970 272 q-13 -16 0 -34 q13 18 0 34z" fill="#ffc857"/></g><g class="sway" style="animation-delay:0.4s;transform-origin:1090px 350px"><path d="M1090 352 V268" stroke="#2e6b3d" stroke-width="7" stroke-linecap="round"/><path d="M1090 318 q-34 -4 -40 -36 q36 0 40 36z M1090 296 q34 -4 40 -36 q-36 0 -40 36z" fill="#3fa34d"/><path d="M1090 272 q-13 -16 0 -34 q13 18 0 34z" fill="#ffc857"/></g><g class="sway" style="animation-delay:1s;transform-origin:1200px 350px"><path d="M1200 352 V268" stroke="#2e6b3d" stroke-width="7" stroke-linecap="round"/><path d="M1200 318 q-34 -4 -40 -36 q36 0 40 36z M1200 296 q34 -4 40 -36 q-36 0 -40 36z" fill="#3fa34d"/><path d="M1200 272 q-13 -16 0 -34 q13 18 0 34z" fill="#ffc857"/></g>
+    <path d="M0 420 V392 Q320 366 640 378 T1280 376 V420 z" fill="#6f4a2f"/>
+    <text x="64" y="150" font-size="80" font-weight="900" letter-spacing="-2" fill="#21432a">AgriSense</text>
+    <text x="68" y="214" font-size="34" font-weight="600" fill="#21432a">Should I water today?</text>
+    <text x="68" y="258" font-size="34" font-weight="600" fill="#21432a">Look up first.</text>
+    <text x="68" y="322" font-size="18" fill="#4b5d45">Live weather, plain advice, and a notebook for your farm.</text>
+  </g>
+</svg>
