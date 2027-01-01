@@ -4,7 +4,7 @@
 
 <h3 align="center">Water this morning, and it may rain by lunch. AgriSense checks the weather and tells a farmer, in plain words.</h3>
 
-<h2 align="center"><a href="https://agrisense-farm.vercel.app">🌱 Try it now</a></h2>
+<h2 align="center"><a href="https://agrisense-farm-orpin.vercel.app">🌱 Try it now</a></h2>
 
 <p align="center">Nothing to install, and no account. Tap <b>See a sample farm</b>.</p>
 
