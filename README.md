@@ -3,7 +3,11 @@
 </p>
 
 <h3 align="center">Water this morning, and it may rain by lunch. AgriSense checks the weather and tells a farmer, in plain words.</h3>
-<!-- live -->
+
+<h2 align="center"><a href="https://agrisense-farm.vercel.app">🌱 Try it now</a></h2>
+
+<p align="center">Nothing to install, and no account. Tap <b>See a sample farm</b>.</p>
+
 <p align="center">
   <a href="#play-run-the-farm-for-a-day">Run the farm for a day</a> &nbsp;·&nbsp;
   <a href="#what-it-does">What it does</a> &nbsp;·&nbsp;
